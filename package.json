@@ -1,0 +1,20 @@
+{
+  "name": "mrkrishna-child-panel",
+  "version": "1.0.0",
+  "description": "MrKrishna Child Panel - Minecraft webstore (Node.js + Express + SQLite)",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.10.0"
+  }
+}
